@@ -18,6 +18,7 @@ require __DIR__ . '/partials/header.php';
     <div class="contact-links">
         <a href="mailto:<?= e($profile['email']); ?>"><?= e($profile['email']); ?></a>
         <a href="tel:<?= e(str_replace(' ', '', $profile['phone'])); ?>"><?= e($profile['phone']); ?></a>
+        <a href="https://instagram.com/<?= e($profile['instagram']); ?>" target="_blank" rel="noopener">@<?= e($profile['instagram']); ?></a>
     </div>
 </section>
 

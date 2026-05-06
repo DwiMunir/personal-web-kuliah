@@ -1,11 +1,12 @@
 <?php
 $profile = [
     'name' => 'Dwi Misbachul Munir',
-    'title' => 'Fullstack Web Developer',
-    'tagline' => 'Membangun aplikasi web yang rapi, fungsional, dan mudah digunakan.',
-    'summary' => 'Mahasiswa Informatika yang berpengalaman membuat aplikasi web dari sisi frontend sampai backend. Terbiasa memakai PHP, Laravel, JavaScript, React, Node.js, MySQL, dan membangun produk untuk kebutuhan bisnis nyata.',
+    'title' => 'Fullstack Developer · Clothing Founder · Freelance Model',
+    'tagline' => 'Membangun produk digital, brand fashion lokal, dan karya visual.',
+    'summary' => 'Mahasiswa Informatika, Fullstack Web Developer, founder brand clothing Silentsoul, dan freelance model foto. Menggabungkan keahlian teknis dengan kepekaan estetika dalam setiap karya.',
     'email' => 'qor768@gmail.com',
     'phone' => '+62 895 3840 46096',
+    'instagram' => '_callmoonnn',
     'location' => 'Tambak, Banyumas, Jawa Tengah',
     'image' => 'assets/profile.webp',
 ];
@@ -41,6 +42,18 @@ $educations = [
 ];
 
 $experiences = [
+    [
+        'company' => 'Silentsoul',
+        'role' => 'Founder & Owner — Clothing Brand',
+        'period' => 'Sekarang',
+        'description' => 'Membangun dan mengelola brand clothing lokal Silentsoul, mulai dari konsep desain, produksi, hingga pemasaran digital.',
+    ],
+    [
+        'company' => 'Freelance',
+        'role' => 'Model Foto',
+        'period' => 'Sekarang',
+        'description' => 'Berpartisipasi dalam sesi pemotretan komersial dan editorial sebagai model foto freelance.',
+    ],
     [
         'company' => 'PT Murni Development Indonesia',
         'role' => 'Frontend Developer',
@@ -84,12 +97,24 @@ $organizations = [
 
 $skills = ['PHP', 'Laravel', 'JavaScript', 'React.js', 'Next.js', 'TypeScript', 'Node.js', 'Express.js', 'MySQL', 'Redis', 'MongoDB', 'Tailwind CSS'];
 
+$achievements = [
+    [
+        'rank'        => '2',
+        'competition' => 'CRE-A-SCIENCE 10.0',
+        'category'    => 'Programming',
+        'organizer'   => 'Universitas Kristen Immanuel',
+        'year'        => '2024',
+        'description' => 'Meraih Juara 2 kategori Programming dalam kompetisi sains dan teknologi antar mahasiswa yang diselenggarakan oleh Universitas Kristen Immanuel.',
+    ],
+];
+
 $pages = [
-    'index.php' => 'Beranda',
+    'index.php'     => 'Beranda',
     'pendidikan.php' => 'Pendidikan',
     'pekerjaan.php' => 'Pekerjaan',
     'organisasi.php' => 'Organisasi',
-    'kontak.php' => 'Kontak',
+    'prestasi.php'  => 'Prestasi',
+    'kontak.php'    => 'Kontak',
 ];
 
 function e(string $value): string

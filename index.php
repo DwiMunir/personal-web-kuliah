@@ -5,6 +5,15 @@ require __DIR__ . '/partials/header.php';
 ?>
 
 <section class="hero">
+    <div class="hero-photo" aria-label="Foto profil">
+        <?php if (file_exists($profile['image'])): ?>
+            <img src="<?= e($profile['image']); ?>" alt="Foto <?= e($profile['name']); ?>">
+        <?php else: ?>
+            <div class="photo-placeholder">
+                <span>DMM</span>
+            </div>
+        <?php endif; ?>
+    </div>
     <div class="hero-copy">
         <p class="eyebrow">Portfolio Pribadi</p>
         <h1><?= e($profile['name']); ?></h1>
@@ -15,19 +24,10 @@ require __DIR__ . '/partials/header.php';
             <a class="button secondary" href="pekerjaan.php">Lihat Pengalaman</a>
         </div>
     </div>
-    <div class="hero-photo" aria-label="Foto profil">
-        <?php if (file_exists($profile['image'])): ?>
-            <img src="<?= e($profile['image']); ?>" alt="Foto <?= e($profile['name']); ?>">
-        <?php else: ?>
-            <div class="photo-placeholder">
-                <span>DMM</span>
-            </div>
-        <?php endif; ?>
-    </div>
 </section>
 
-<section class="section two-column">
-    <div>
+<section class="section biodata-section">
+    <div class="section-heading">
         <p class="section-label">Biodata</p>
         <h2>Identitas Singkat</h2>
         <p class="section-copy"><?= e($profile['tagline']); ?></p>
@@ -64,6 +64,32 @@ require __DIR__ . '/partials/header.php';
             <span>Kontak</span>
             <strong>Email dan telepon</strong>
         </a>
+        <a class="overview-item overview-item--featured" href="prestasi.php">
+            <span>Prestasi</span>
+            <strong><?= count($achievements); ?> penghargaan</strong>
+        </a>
+    </div>
+</section>
+
+<section class="section achievement-highlight">
+    <div class="section-heading">
+        <p class="section-label">Penghargaan</p>
+        <h2>Prestasi</h2>
+    </div>
+    <div class="achievement-list">
+        <?php foreach ($achievements as $a): ?>
+        <div class="achievement-item">
+            <div class="achievement-rank">
+                <span><?= e($a['rank']); ?></span>
+            </div>
+            <div class="achievement-body">
+                <p class="period"><?= e($a['year']); ?> &middot; <?= e($a['organizer']); ?></p>
+                <h3><?= e($a['competition']); ?></h3>
+                <p class="company"><?= e($a['category']); ?></p>
+                <p><?= e($a['description']); ?></p>
+            </div>
+        </div>
+        <?php endforeach; ?>
     </div>
 </section>
 
